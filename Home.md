@@ -1,1 +1,3 @@
-Welcome to the SPARC wiki!
+Welcome to the jamiamsudh wiki!
+
+Check out the sidebar to the right.
